@@ -1,8 +1,8 @@
 {
   "schema": "rally-coach/latest/1",
-  "version": "1.0.3",
-  "tag": "v1.0.3",
-  "published_at": "2026-11-29T15:57:28.610454Z",
+  "version": "1.0.4",
+  "tag": "v1.0.4",
+  "published_at": "2026-11-29T17:11:58.917885Z",
   "url": "https://rally-coach.b4mad.technology/download/",
-  "notes_markdown": "- Update notices appear reliably, also right after an update.\n- See what is new in each release on the About page.\n- The update notice now links to the download page on our website.\n- Recordings with AM/PM clocks in their filenames now link to their runs."
+  "notes_markdown": "- Pages stay usable while a map loads; slow maps show a Retry button and code.\n- Step through recent runs on Home without waiting; startup shows saved history first."
 }
