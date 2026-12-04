@@ -1,8 +1,8 @@
 {
   "schema": "rally-coach/latest/1",
-  "version": "1.0.4",
-  "tag": "v1.0.4",
-  "published_at": "2026-11-29T17:11:58.917885Z",
+  "version": "1.1.0",
+  "tag": "v1.1.0",
+  "published_at": "2026-12-04T18:04:11Z",
   "url": "https://rally-coach.b4mad.technology/download/",
-  "notes_markdown": "- Pages stay usable while a map loads; slow maps show a Retry button and code.\n- Step through recent runs on Home without waiting; startup shows saved history first."
+  "notes_markdown": "- Compare runs by mini-sector: your time plus time and minimum-speed gaps.\n- See sector times, signed gaps and the cumulative time difference above the charts.\n- Show mini-sectors at any zoom, with gain and loss bars over the delta line.\n- Find where time goes in one sortable Mini-sectors table, largest loss first.\n- Inspect driving events along the distance, such as braking, coasting and pedal overlap.\n- Telemetry shows your run first; the timing menu explains slow loads.\n- Switch worksheets with tabs and sort every telemetry table by any column.\n- Tell same-name stages apart by map ID and a badge for BTB stages.\n- Imagery loads on more stages, and missing maps are explained.\n- Take a guided tour of the whole app; help pages in English and German.\n- See in Settings which game folders Coach found, and choose your own.\n- Find telemetry with dotted dates, pacenotes in other or linked folders, and disabled MyPacenotes."
 }
