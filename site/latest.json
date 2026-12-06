@@ -1,8 +1,8 @@
 {
   "schema": "rally-coach/latest/1",
-  "version": "1.1.0",
-  "tag": "v1.1.0",
-  "published_at": "2026-12-04T18:04:11Z",
+  "version": "1.1.1",
+  "tag": "v1.1.1",
+  "published_at": "2026-12-06T11:04:16Z",
   "url": "https://rally-coach.b4mad.technology/download/",
-  "notes_markdown": "- Compare runs by mini-sector: your time plus time and minimum-speed gaps.\n- See sector times, signed gaps and the cumulative time difference above the charts.\n- Show mini-sectors at any zoom, with gain and loss bars over the delta line.\n- Find where time goes in one sortable Mini-sectors table, largest loss first.\n- Inspect driving events along the distance, such as braking, coasting and pedal overlap.\n- Telemetry shows your run first; the timing menu explains slow loads.\n- Switch worksheets with tabs and sort every telemetry table by any column.\n- Tell same-name stages apart by map ID and a badge for BTB stages.\n- Imagery loads on more stages, and missing maps are explained.\n- Take a guided tour of the whole app; help pages in English and German.\n- See in Settings which game folders Coach found, and choose your own.\n- Find telemetry with dotted dates, pacenotes in other or linked folders, and disabled MyPacenotes."
+  "notes_markdown": "- Mac downloads are now signed and notarized by Apple; no security workaround needed.\n- Update notices now come from our GitHub release page.\n- More saved setups open; Coach shows when it skipped extra data at a file's end.\n- BTB telemetry opens even when the recording filename uses a different stage slot.\n- Bisanne maps open from both current and older map publications.\n- Stage lengths show in kilometres even when some recordings are partial.\n- Compare checks recordings in batches and lets you continue where it stopped.\n- Telemetry explains why replay lines and map markers could not load.\n- Run details and telemetry recover by themselves after a background refresh.\n- The Roadbook no longer shows a source error while map availability updates.\n- Coach remembers that you have seen the tour.\n- Chart fills stay inside the plot when the view excludes zero."
 }
