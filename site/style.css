@@ -122,6 +122,7 @@
   --channel-speed: var(--ink);
   --channel-throttle: #16703a;
   --channel-brake: #bc3434;
+  --channel-handbrake: #007a9e;
   --channel-steering: #537b00;
   --channel-gear: #7951ae;
   --channel-rpm: #956000;
@@ -161,6 +162,7 @@
     --run-6: #008300;
     --channel-throttle: #64ce87;
     --channel-brake: #ff7972;
+    --channel-handbrake: #56c8ed;
     --channel-steering: #b9d963;
     --channel-gear: #c2a0ef;
     --channel-rpm: #edbf67;
@@ -198,6 +200,7 @@
   --run-6: #008300;
   --channel-throttle: #64ce87;
   --channel-brake: #ff7972;
+  --channel-handbrake: #56c8ed;
   --channel-steering: #b9d963;
   --channel-gear: #c2a0ef;
   --channel-rpm: #edbf67;
@@ -241,8 +244,13 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Tables sit on a sheet above the notebook grid. Local backgrounds and row
-   states may override these defaults; transparent cells reveal row highlights. */
+/* Data sits on one sheet; headings and prose stay on the page grid. */
+.data-sheet {
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--rule-soft);
+}
+
+/* Local row states may override the sheet; transparent cells reveal highlights. */
 main table {
   background: var(--paper);
   box-shadow: 0 0 0 1px var(--rule-soft);

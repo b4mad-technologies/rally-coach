@@ -1,0 +1,14 @@
+/app/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-MGZhNnXpnPYCLKU1IGCeNo1a4TWT/3m3GVzuC5LjYZ0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Cache-Control: no-cache
+/app/_app/immutable/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/app/_app/immutable/workers/*
+  ! Cache-Control
+  Cache-Control: no-store
+/app/engine/b4r-wasm-core.e2ccde84af6e3a24.wasm
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable

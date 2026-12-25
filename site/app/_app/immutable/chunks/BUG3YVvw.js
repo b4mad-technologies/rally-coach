@@ -1,0 +1,1 @@
+import{i as r}from"./Byl67u6F.js";const o=r({topic:"",opener:null,revision:0});function p(n,e){o.opener=e,o.topic=n,o.revision++}function c(){o.topic="",o.opener?.isConnected&&o.opener.focus({preventScroll:!0}),o.opener=null}export{c,o as m,p as o};
